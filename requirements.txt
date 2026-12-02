@@ -1,0 +1,7 @@
+# Sentinel 2.0 runtime dependencies (supported Python: 3.13)
+# SQLite is provided by Python's standard library (sqlite3).
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.5.5
+scikit-learn==1.9.1
+scipy==1.18.1

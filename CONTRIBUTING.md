@@ -70,9 +70,10 @@ task. Use `fix/` or `docs/` when appropriate. Create the branch from current
 - Exclude secrets, private warehouse records, personal identifiers and local
   generated files. Keep intentional synthetic examples small and labelled.
 
-This foundation task does not introduce a runnable application or an automated
-test suite. Use the setup and verification commands added by later tasks when
-they become available; do not report commands as passing before running them.
+Use the local environment setup in [docs/development.md](docs/development.md)
+(Python 3.13 with `requirements-dev.txt`). Run `python -m pytest` for automated
+checks and `python -m streamlit run app.py` to verify the Streamlit entrypoint
+when relevant; do not report commands as passing before running them.
 
 ## 4. Review your changes, commit and push your branch
 

@@ -1,0 +1,3 @@
+# Sentinel 2.0 local development and test dependencies (supported Python: 3.13)
+-r requirements.txt
+pytest==9.2.0

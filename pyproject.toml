@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel-inventory"
+version = "0.1.0-dev"
+description = "Sentinel 2.0: uncertainty-aware corrective action planning for warehouse inventory."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "streamlit==1.68.0",
+    "pandas==2.3.3",
+    "numpy==2.5.5",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["sentinel*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

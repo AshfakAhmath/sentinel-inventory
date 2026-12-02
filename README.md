@@ -11,10 +11,12 @@ corroboration of evidence, information decay and verified outcome memory.
 ## Development status
 
 This repository is at the **foundation stage** of the NEXUS 2026 Ideathon MVP.
-It contains the contribution workflow, shared project guide and AI task prompts.
-Application implementation follows the coded backlog; the implementation folders
-do not yet form a runnable application. No model performance or warehouse savings
-have been demonstrated in this repository.
+It contains the contribution workflow, shared project guide, AI task prompts,
+and the reproducible Python 3.13 / Streamlit local environment bootstrap
+([SNT-002](https://github.com/AshfakAhmath/sentinel-inventory/issues/2)).
+The full application shell, shared schemas, risk model, optimizer, and simulator
+are not yet implemented. No model performance or warehouse savings have been
+demonstrated in this repository.
 
 The planned workflow is:
 
@@ -40,18 +42,29 @@ current assignment; this table does not assign permanent subsystem ownership.
 sentinel-inventory/
 |-- .github/
 |   `-- pull_request_template.md
+|-- .streamlit/
+|   `-- config.toml          # Non-secret Streamlit configuration
 |-- configs/                 # Future versioned scenario and controller settings
 |-- data/
 |   `-- examples/            # Small, clearly labelled synthetic examples
 |-- docs/
-|   `-- AI_TASK_PROMPTS.md    # Exact prompts for all 56 coded tasks
-|-- sentinel/                # Future application and decision-control modules
-|-- tests/                   # Future checks for implemented behaviour
+|   |-- AI_TASK_PROMPTS.md   # Exact prompts for all 56 coded tasks
+|   `-- development.md       # Local environment setup and commands (SNT-002)
+|-- sentinel/
+|   `-- __init__.py          # Package bootstrap (modules added in later tasks)
+|-- tests/
+|   `-- test_environment.py  # Environment and bootstrap launch checks
+|-- .env.example             # Sanitised local environment variable template
 |-- .gitignore
+|-- .python-version          # Supported Python version (3.13)
 |-- AGENTS.md                # AI-agent entry instructions
 |-- CONTRIBUTING.md
 |-- PROJECT_GUIDE.md         # Shared technical context and task index
-`-- README.md
+|-- README.md
+|-- app.py                   # Minimal Streamlit bootstrap entrypoint (SNT-002)
+|-- pyproject.toml           # Python 3.13 project and pytest configuration
+|-- requirements.txt         # Pinned runtime dependencies
+`-- requirements-dev.txt     # Pinned development and test dependencies
 ```
 
 Empty implementation directories contain `.gitkeep` so Git can track their
@@ -70,10 +83,25 @@ own issues.
 
 3. Read [CONTRIBUTING.md](CONTRIBUTING.md), select a ready issue and check its
    dependencies before creating a task branch.
+4. Set up the reproducible **Python 3.13** virtual environment (see
+   [docs/development.md](docs/development.md) for full details and macOS/Linux
+   commands):
 
-The supported Python version, dependencies and launch instructions will be
-established in [SNT-002](https://github.com/AshfakAhmath/sentinel-inventory/issues/2).
-There is currently no application launch or test-suite command to run.
+   ```powershell
+   py -3.13 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   python -m pip install -r requirements-dev.txt
+   ```
+
+5. Use the documented launch and test commands with `.venv` active:
+
+   - Launch the Streamlit app: `python -m streamlit run app.py`
+   - Run the test suite: `python -m pytest`
+
+Keep `.venv/`, `.env`, `.streamlit/secrets.toml`, local SQLite files, and
+private data out of version control. Use `.env.example` as a sanitised template
+for local overrides.
 
 ## Work with an AI coding agent
 
