@@ -11,10 +11,10 @@ corroboration of evidence, information decay and verified outcome memory.
 ## Development status
 
 This repository is at the **foundation stage** of the NEXUS 2026 Ideathon MVP.
-SNT-001 establishes the repository structure and contribution workflow. The
-folders below are placeholders for implementation tasks; they do not yet form a
-runnable application. No model performance or warehouse savings have been
-demonstrated in this repository.
+It contains the contribution workflow, shared project guide and AI task prompts.
+Application implementation follows the coded backlog; the implementation folders
+do not yet form a runnable application. No model performance or warehouse savings
+have been demonstrated in this repository.
 
 The planned workflow is:
 
@@ -43,11 +43,14 @@ sentinel-inventory/
 |-- configs/                 # Future versioned scenario and controller settings
 |-- data/
 |   `-- examples/            # Small, clearly labelled synthetic examples
-|-- docs/                    # Architecture, assumptions and development evidence
+|-- docs/
+|   `-- AI_TASK_PROMPTS.md    # Exact prompts for all 56 coded tasks
 |-- sentinel/                # Future application and decision-control modules
 |-- tests/                   # Future checks for implemented behaviour
 |-- .gitignore
+|-- AGENTS.md                # AI-agent entry instructions
 |-- CONTRIBUTING.md
+|-- PROJECT_GUIDE.md         # Shared technical context and task index
 `-- README.md
 ```
 
@@ -71,6 +74,22 @@ own issues.
 The supported Python version, dependencies and launch instructions will be
 established in [SNT-002](https://github.com/AshfakAhmath/sentinel-inventory/issues/2).
 There is currently no application launch or test-suite command to run.
+
+## Work with an AI coding agent
+
+Start with [PROJECT_GUIDE.md](PROJECT_GUIDE.md), the shared reference for the
+project purpose, architecture baseline, contracts, mechanisms, formulas,
+assumptions, evaluation and competition requirements.
+
+Then open [AI_TASK_PROMPTS.md](docs/AI_TASK_PROMPTS.md), find your assigned code
+and copy that task's complete prompt into the agent. Give it access to this
+checkout and the live issue. The agent should read [AGENTS.md](AGENTS.md), inspect
+the current implementation and check dependencies before editing.
+
+Some editors discover `AGENTS.md` automatically; otherwise explicitly ask the
+agent to read it. Implement one task at a time, coordinate shared contracts and
+review generated work. The prompt catalogue is a starting snapshot, not evidence
+that a dependency or feature is already complete.
 
 ## Task tracking
 

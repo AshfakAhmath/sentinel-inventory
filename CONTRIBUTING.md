@@ -5,6 +5,21 @@ rotate across project areas rather than owning permanent subsystems. Each issue
 has one coordinating implementer and a different teammate designated to review
 the implementation.
 
+## Shared context for AI-assisted tasks
+
+Read [PROJECT_GUIDE.md](PROJECT_GUIDE.md) before implementing a task. It contains
+the common technical baseline and links to all task prompts. Copy only your
+assigned block from [AI_TASK_PROMPTS.md](docs/AI_TASK_PROMPTS.md) into the coding
+agent, with access to this checkout and the live issue. Ask the agent to read
+[AGENTS.md](AGENTS.md), inspect current code and respect other members' changes.
+
+The live issue supplies current ownership, scope and dependency evidence.
+Approved architecture and shared contracts supply implementation details. If a
+task changes an agreed interface or a fact recorded in the guide, coordinate the
+change and update the documentation in the same PR. A task prompt is not proof
+that prerequisite work exists. Default AI output stays local and uncommitted
+until the member reviews it and chooses the next Git steps.
+
 ## 1. Select and claim a ready issue
 
 - Read the issue's scope, dependencies and acceptance criteria.
