@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Sentinel local credentials; keep a sanitised example template versionable
+.env.*
+!.env.example
+
+# Sentinel local/private inputs, runtime state and generated runs
+# Commit only deliberate, reviewed examples or evidence outside these locations.
+/data/raw/
+/data/private/
+/data/local/
+/data/generated/
+/runs/
