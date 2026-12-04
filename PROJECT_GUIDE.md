@@ -104,10 +104,10 @@ integrity/disclosure/clarity 5. More complete working solutions can score higher
 
 The proposal baseline is Python, Streamlit, pandas/NumPy, SQLite for local state,
 scikit-learn logistic regression and SciPy MILP. SNT-002 establishes the supported
-Python version and reproducible dependencies. SNT-003 records approved architecture
-in `docs/architecture.md`; SNT-004 records approved data/service contracts in
-`docs/data-contract.md` and implements shared types. These are target outputs,
-not claims that those files or features exist now.
+Python version and reproducible dependencies. The [SNT-003 architecture draft](docs/architecture.md)
+describes the planned boundaries, workflow and screens and is pending team review.
+SNT-004 will record approved data/service contracts in `docs/data-contract.md`
+and implement shared types.
 
 Do not replace this stack or add a separate frontend/API, LLM decision service,
 reinforcement learning, vision, blockchain or hardware as an unrelated task.
