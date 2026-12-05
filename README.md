@@ -154,6 +154,8 @@ Task codes such as `SNT-013` identify backlog tasks. GitHub issue numbers such a
 ## Data, evidence and AI assistance
 
 Commit only small, clearly labelled synthetic examples in `data/examples/`.
+The [CSV import guide](docs/csv-imports.md) links to stock, movement and verified-count
+templates and explains how to prepare the files.
 Keep raw/private warehouse exports, credentials and local runtime data out of
 version control. The ignore rules reserve `data/raw/`, `data/private/`,
 `data/local/`, `data/generated/` and `runs/` for local files; review any deliberate

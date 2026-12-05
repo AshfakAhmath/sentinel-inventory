@@ -4,6 +4,8 @@ This is a **synthetic arithmetic fixture with illustrative assumptions**, not an
 experimental performance result, fitted model, field observation or evidence of
 warehouse savings. Its source is [PROJECT_GUIDE.md section 8](../../PROJECT_GUIDE.md#8-canonical-five-case-arithmetic-fixture).
 
+For stock, movement and verified-count examples, see the [SNT-010 CSV guide](../../docs/csv-imports.md).
+
 - [worked_shift.py](worked_shift.py) holds the assumed inputs using the merged
   SNT-004 `ExceptionCase`, `ActionOption`, `RepairTicket` and `ShiftRequest` records.
   It contains no optimizer, utility service or execution logic.

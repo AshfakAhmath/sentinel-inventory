@@ -1,0 +1,3 @@
+outcome_id,case_id,verified_at,source,finding,schema_version
+SYN-OUTCOME-001,SYN-CASE-001,2026-01-01T04:20:00Z,synthetic-count-register,"Counted 98 each for SYN-SKU-001, lot SYN-LOT-001, at SYN-A01.",snt-004.draft1
+SYN-OUTCOME-002,SYN-CASE-002,2026-01-01T10:15:00+05:30,synthetic-count-register,"Counted 12.5 kg for SYN-SKU-003, lot SYN-LOT-003, at SYN-B01.",snt-004.draft1

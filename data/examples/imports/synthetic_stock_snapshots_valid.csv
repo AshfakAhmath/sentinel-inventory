@@ -1,0 +1,4 @@
+snapshot_id,sku,lot,location,recorded_quantity,unit,effective_at,available_at,source,device_id,transaction_id,synthetic,schema_version
+synthetic-wms:snapshot:001,SYN-SKU-001,SYN-LOT-001,SYN-A01,100,each,2026-01-01T09:00:00+05:30,2026-01-01T09:05:00+05:30,synthetic-wms,,,true,snt-004.draft1
+synthetic-wms:snapshot:002,SYN-SKU-002,SYN-LOT-002,SYN-A02,-2,each,2026-01-01T03:30:00Z,2026-01-01T03:35:00Z,synthetic-wms,,,true,snt-004.draft1
+synthetic-wms:snapshot:003,SYN-SKU-003,SYN-LOT-003,SYN-B01,12.5,kg,2026-01-01T03:30:00Z,2026-01-01T03:35:00Z,synthetic-wms,,,true,snt-004.draft1
