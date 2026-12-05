@@ -14,7 +14,8 @@ This repository is at the **foundation stage** of the NEXUS 2026 Ideathon MVP.
 It contains the contribution workflow, shared project guide, AI task prompts,
 and the reproducible Python 3.13 / Streamlit local environment bootstrap
 ([SNT-002](https://github.com/AshfakAhmath/sentinel-inventory/issues/2)).
-The full application shell, shared schemas, risk model, optimizer, and simulator
+The [shared schema and interface proposal](docs/data-contract.md) is available
+for review. The full application shell, risk model, optimizer, and simulator
 are not yet implemented. No model performance or warehouse savings have been
 demonstrated in this repository.
 
