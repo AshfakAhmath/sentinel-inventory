@@ -102,6 +102,10 @@ integrity/disclosure/clarity 5. More complete working solutions can score higher
 
 ## 4. Architecture baseline and boundaries
 
+SNT-006 provides six navigable Streamlit screens with labelled read-only example
+responses. Import draft text persists across screen changes in the same session.
+Codex assisted with the shell and navigation checks.
+
 The proposal baseline is Python, Streamlit, pandas/NumPy, SQLite for local state,
 scikit-learn logistic regression and SciPy MILP. SNT-002 establishes the supported
 Python version and reproducible dependencies. The [SNT-003 architecture draft](docs/architecture.md)

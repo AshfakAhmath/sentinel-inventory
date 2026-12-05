@@ -2,7 +2,7 @@
 
 Status **Proposed, pending team review**. This SNT-003 draft elaborates the
 [project baseline](../PROJECT_GUIDE.md#4-architecture-baseline-and-boundaries).
-The current Streamlit entry point is an environment bootstrap. The workflows
+The current Streamlit entry point provides six screens with a read-only example adapter. The workflows
 below are planned. SNT-004 owns shared records, signatures, and error semantics
 once the architecture has been reviewed.
 

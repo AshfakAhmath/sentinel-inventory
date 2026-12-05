@@ -15,7 +15,8 @@ It contains the contribution workflow, shared project guide, AI task prompts,
 and the reproducible Python 3.13 / Streamlit local environment bootstrap
 ([SNT-002](https://github.com/AshfakAhmath/sentinel-inventory/issues/2)).
 The [shared schema and interface proposal](docs/data-contract.md) is available
-for review. The full application shell, risk model, optimizer, and simulator
+for review. The Streamlit shell opens Overview, Imports, Exceptions, Shift
+Planner, Outcomes and Evaluation with labelled example responses. The risk model, optimizer, and simulator
 are not yet implemented. No model performance or warehouse savings have been
 demonstrated in this repository.
 
@@ -66,7 +67,7 @@ sentinel-inventory/
 |-- CONTRIBUTING.md
 |-- PROJECT_GUIDE.md         # Shared technical context and task index
 |-- README.md
-|-- app.py                   # Minimal Streamlit bootstrap entrypoint (SNT-002)
+|-- app.py                   # Streamlit application shell (SNT-006)
 |-- pyproject.toml           # Python 3.13 project and pytest configuration
 |-- requirements.txt         # Pinned runtime dependencies
 `-- requirements-dev.txt     # Pinned development and test dependencies
