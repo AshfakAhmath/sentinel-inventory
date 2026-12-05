@@ -71,10 +71,11 @@ With `.venv` activated at the repository root:
 Using `python -m ...` ensures the active `.venv` interpreter is always used and
 avoids Windows Application Control blocks on pip-generated `.exe` script shims.
 
-Currently, `app.py` is a minimal SNT-002 environment bootstrap that confirms the
-Python/Streamlit runtime launches cleanly. The multi-screen application shell is
-planned in SNT-006; schemas, controller logic, persistence, and simulation
-belong to their own backlog tasks.
+Use the Workspace sidebar to open each screen. Imports includes a session-local
+batch reference draft and an illustrative row error. Exceptions shows the reason
+a risk estimate is unavailable. A spinner covers pending screen reads.
+The read-only adapter in `sentinel/shell.py` supplies labelled temporary responses.
+Replace the adapter at the `show_shell` call when the application services exist.
 
 ## Secrets and local files excluded from Git
 
@@ -97,5 +98,6 @@ Before closing SNT-002, all three members should verify on their own machines:
 1. `python --version` reports `3.13.x` inside `.venv`.
 2. `python -m pip install -r requirements-dev.txt` succeeds in a clean `.venv`.
 3. `python -m pytest` passes with zero failures.
-4. `python -m streamlit run app.py` launches the bootstrap page without errors.
+4. `python -m streamlit run app.py` opens Overview. Enter a draft in Imports,
+   visit another screen and return to check the reference is retained.
 5. `git status` remains clean with `.venv/` and any local `.env` or `.streamlit/secrets.toml` ignored.
