@@ -70,10 +70,10 @@ task. Use `fix/` or `docs/` when appropriate. Create the branch from current
 - Exclude secrets, private warehouse records, personal identifiers and local
   generated files. Keep intentional synthetic examples small and labelled.
 
-Use the local environment setup in [docs/development.md](docs/development.md)
-(Python 3.13 with `requirements-dev.txt`). Run `python -m pytest` for automated
-checks and `python -m streamlit run app.py` to verify the Streamlit entrypoint
-when relevant; do not report commands as passing before running them.
+Use the Python 3.13 environment in [docs/development.md](docs/development.md).
+Run the documented shared syntax, import and test commands before review. Run
+`python -m streamlit run app.py` when the Streamlit entry point needs manual
+verification. Report the actual outcome of each check.
 
 ## 4. Review your changes, commit and push your branch
 
@@ -121,10 +121,11 @@ Push corrections to the same task branch so the existing PR updates. If `main`
 has changed in a way that affects your work, update your branch using the team's
 agreed merge/rebase approach, resolve conflicts and rerun the relevant checks.
 
-Merge only when the acceptance criteria are satisfied, relevant checks pass,
-review feedback is addressed and a different member has approved. Repository
-rules may enforce these requirements; the team follows them even when a rule
-has not been configured. Move the board item to **Review** while review is active.
+Merge only when the acceptance criteria are satisfied, **Sentinel Python checks**
+passes for the current pull request revision, review feedback is addressed, and
+the designated teammate has approved that revision. Follow this rule manually
+until GitHub enforces it through `main` protection.
+Move the board item to **Review** while review is active.
 
 ## 7. Complete the issue and clean up
 
