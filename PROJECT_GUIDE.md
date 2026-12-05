@@ -323,6 +323,14 @@ discretionary minutes and is infeasible. No follow-up benefit is credited to A
 in this fixture. Enumerate permitted combinations independently to check the
 real planner. This arithmetic is not experimental evidence that Sentinel wins.
 
+The SNT-005 [executable synthetic fixture](data/examples/worked_shift.py) reuses
+the merged SNT-004 records. Its [saved expectations](data/examples/worked_shift_expected.json)
+are separate from planner inputs; [independent checks](tests/test_worked_shift.py)
+enumerate all permitted combinations without calling a planner. See the
+[fixture notes](data/examples/README.md) for prerequisites, single-ticket charging,
+whole-action audit rounding and remaining integration/review limits. These are
+arithmetic checks, not experimental performance results or recorded actual work.
+
 ## 9. Simulator assumptions and reproducible evaluation
 
 Starting assumptions from the proposal, not measured warehouse rates:
