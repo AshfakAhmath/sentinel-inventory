@@ -425,6 +425,10 @@ recorded and another teammate has reviewed it. A generated function, screen or
 passing superficial test alone does not establish those criteria. Use meaningful
 checks appropriate to the change; do not invent test commands before setup exists.
 
+SNT-008 defines one shared Python 3.13 job for pull requests into `main` and
+pushes to `main`. See the [development guide](docs/development.md#github-actions-rollout-and-verification-snt-008)
+for the identical local commands, first-run evidence and review requirements.
+
 ## 12. Five-model feasibility, SDGs and privacy
 
 | Model | Proposal baseline and limits |

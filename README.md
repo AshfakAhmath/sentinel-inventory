@@ -115,10 +115,8 @@ own issues.
    python -m pip install -r requirements-dev.txt
    ```
 
-5. Use the documented launch and test commands with `.venv` active:
-
-   - Launch the Streamlit app: `python -m streamlit run app.py`
-   - Run the test suite: `python -m pytest`
+5. With `.venv` active, run the [shared syntax, import and test checks](docs/development.md#standard-commands)
+   before review. Launch the Streamlit app when needed with `python -m streamlit run app.py`.
 
 Keep `.venv/`, `.env`, `.streamlit/secrets.toml`, local SQLite files, and
 private data out of version control. Use `.env.example` as a sanitised template
