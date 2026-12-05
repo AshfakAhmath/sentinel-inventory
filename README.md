@@ -19,6 +19,10 @@ for review. The full application shell, risk model, optimizer, and simulator
 are not yet implemented. No model performance or warehouse savings have been
 demonstrated in this repository.
 
+The [SNT-005 five-case fixture](data/examples/README.md) provides labelled
+synthetic arithmetic inputs, saved expected outputs and independent checks.
+It does not establish planner implementation or experimental performance.
+
 The planned workflow is:
 
 ```text

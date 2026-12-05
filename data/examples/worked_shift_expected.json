@@ -1,0 +1,29 @@
+{
+  "fixture_version": "worked-shift.assumptions.v1",
+  "classification": "synthetic_arithmetic_expectations",
+  "experimental_performance_result": false,
+  "mandatory_work": [{"case_id": "A", "action_id": "A-verify", "reserved_minutes": 3, "utility_lkr": null}],
+  "audit_reserve": {"fraction": "1/10", "whole_count_minutes": 8, "count": 1, "reserved_minutes": 8},
+  "available_minutes": 50,
+  "discretionary_minutes": 39,
+  "eligible_action_kinds": {
+    "A": ["verify"],
+    "B": ["relocate", "defer"],
+    "C": ["process_repair", "defer"],
+    "D": ["count", "defer"],
+    "E": ["defer"]
+  },
+  "standalone_net_utility_lkr": {"A": null, "B": 68, "C": 50, "D": 28, "E": 0},
+  "combinations": [
+    {"selected_cases": [], "utility_lkr": 0, "discretionary_minutes": 0, "total_reserved_minutes": 11, "feasible": true},
+    {"selected_cases": ["B"], "utility_lkr": 68, "discretionary_minutes": 12, "total_reserved_minutes": 23, "feasible": true},
+    {"selected_cases": ["C"], "utility_lkr": 50, "discretionary_minutes": 20, "total_reserved_minutes": 31, "feasible": true},
+    {"selected_cases": ["D"], "utility_lkr": 28, "discretionary_minutes": 8, "total_reserved_minutes": 19, "feasible": true},
+    {"selected_cases": ["B", "C"], "utility_lkr": 118, "discretionary_minutes": 32, "total_reserved_minutes": 43, "feasible": true},
+    {"selected_cases": ["B", "D"], "utility_lkr": 96, "discretionary_minutes": 20, "total_reserved_minutes": 31, "feasible": true},
+    {"selected_cases": ["C", "D"], "utility_lkr": 78, "discretionary_minutes": 28, "total_reserved_minutes": 39, "feasible": true},
+    {"selected_cases": ["B", "C", "D"], "utility_lkr": 146, "discretionary_minutes": 40, "total_reserved_minutes": 51, "feasible": false}
+  ],
+  "optimum": {"selected_cases": ["B", "C"], "utility_lkr": 118, "discretionary_minutes": 32, "total_reserved_minutes": 43, "unused_minutes": 7},
+  "greedy": {"ranking": ["B", "D", "C"], "selected_cases": ["B", "D"], "utility_lkr": 96, "discretionary_minutes": 20, "total_reserved_minutes": 31}
+}
