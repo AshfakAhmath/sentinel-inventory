@@ -105,6 +105,11 @@ integrity/disclosure/clarity 5. More complete working solutions can score higher
 SNT-006 provides six navigable Streamlit screens with labelled read-only example
 responses. Import draft text persists across screen changes in the same session.
 Codex assisted with the shell and navigation checks.
+SNT-007 adds the replaceable `StateStore` interface (`sentinel/storage.py`) and
+local transactional `SQLiteStateStore` (`sentinel/sqlite_store.py`) covering
+versioned imports, cases, plans, approvals, outcomes, configurations, model
+references and benchmark runs, distinct from transient UI state. Local SQLite
+files are excluded from Git and do not prove cloud host durability (SNT-009).
 
 The proposal baseline is Python, Streamlit, pandas/NumPy, SQLite for local state,
 scikit-learn logistic regression and SciPy MILP. SNT-002 establishes the supported
