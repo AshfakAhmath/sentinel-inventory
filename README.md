@@ -21,6 +21,8 @@ storage (`StateStore` and local `SQLiteStateStore`) is implemented for imports,
 cases, plans, approvals, outcomes, configurations, model references and
 experiment runs ([storage notes](docs/storage.md)); durable hosted persistence
 still depends on [SNT-009](https://github.com/AshfakAhmath/sentinel-inventory/issues/9).
+The [SNT-009 deployment runbook](docs/deployment.md) describes the Fly.io setup
+and the separate synthetic workspace used to verify persistence and reset.
 The ingestion, controller, risk model, optimizer, simulator and screen-service
 integrations are not yet implemented. No model performance or warehouse savings have been
 demonstrated in this repository.

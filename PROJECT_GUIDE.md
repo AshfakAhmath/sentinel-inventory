@@ -110,6 +110,10 @@ local transactional `SQLiteStateStore` (`sentinel/sqlite_store.py`) covering
 versioned imports, cases, plans, approvals, outcomes, configurations, model
 references and benchmark runs, distinct from transient UI state. Local SQLite
 files are excluded from Git and do not prove cloud host durability (SNT-009).
+SNT-009 prepares a single Fly.io Machine with mounted SQLite storage and a
+synthetic workspace probe using the SNT-007 store. The [deployment runbook](docs/deployment.md)
+defines the different-device access, restart, redeploy and reset evidence needed
+to verify the hosted setup.
 
 The proposal baseline is Python, Streamlit, pandas/NumPy, SQLite for local state,
 scikit-learn logistic regression and SciPy MILP. SNT-002 establishes the supported

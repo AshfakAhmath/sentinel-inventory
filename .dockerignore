@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!.dockerignore
+!app.py
+!requirements.txt
+!.streamlit/
+!.streamlit/config.toml
+!sentinel/
+!sentinel/*.py
