@@ -171,6 +171,8 @@ isolation early. Do not assume a cloud host preserves a local SQLite file.
 The following semantics are the proposal baseline for SNT-004 to formalize.
 Field names below are concepts, not a frozen serialized schema. Once the shared
 contract is approved, all tasks use its exact names, enum values and types.
+The [SNT-010 CSV guide](docs/csv-imports.md) maps the merged SNT-004 records to
+example files for observations and the verified-count handoff.
 
 | Record | Required meaning |
 | --- | --- |
