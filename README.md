@@ -16,8 +16,13 @@ and the reproducible Python 3.13 / Streamlit local environment bootstrap
 ([SNT-002](https://github.com/AshfakAhmath/sentinel-inventory/issues/2)).
 The [shared schema and interface proposal](docs/data-contract.md) is available
 for review. The Streamlit shell opens Overview, Imports, Exceptions, Shift
-Planner, Outcomes and Evaluation with labelled example responses. The risk model, optimizer, and simulator
-are not yet implemented. No model performance or warehouse savings have been
+Planner, Outcomes and Evaluation with labelled example responses. Versioned
+storage (`StateStore` and local `SQLiteStateStore`) is implemented for imports,
+cases, plans, approvals, outcomes, configurations, model references and
+experiment runs ([storage notes](docs/storage.md)); durable hosted persistence
+still depends on [SNT-009](https://github.com/AshfakAhmath/sentinel-inventory/issues/9).
+The ingestion, controller, risk model, optimizer, simulator and screen-service
+integrations are not yet implemented. No model performance or warehouse savings have been
 demonstrated in this repository.
 
 The [SNT-005 five-case fixture](data/examples/README.md) provides labelled
@@ -55,11 +60,21 @@ sentinel-inventory/
 |   `-- examples/            # Small, clearly labelled synthetic examples
 |-- docs/
 |   |-- AI_TASK_PROMPTS.md   # Exact prompts for all 56 coded tasks
-|   `-- development.md       # Local environment setup and commands (SNT-002)
+|   |-- development.md       # Local environment setup and commands (SNT-002)
+|   `-- storage.md           # Versioned StateStore and SQLite backend notes (SNT-007)
 |-- sentinel/
-|   `-- __init__.py          # Package bootstrap (modules added in later tasks)
+|   |-- __init__.py          # Package bootstrap
+|   |-- interfaces.py        # Shared application ports (SNT-004)
+|   |-- schemas.py           # Typed records and contract validation (SNT-004)
+|   |-- shell.py             # Read-only shell adapter (SNT-006)
+|   |-- sqlite_store.py      # SQLite implementation of StateStore (SNT-007)
+|   `-- storage.py           # Replaceable storage interface and envelopes (SNT-007)
 |-- tests/
-|   `-- test_environment.py  # Environment and bootstrap launch checks
+|   |-- test_contract.py     # SNT-004 contract checks
+|   |-- test_environment.py  # Environment and bootstrap launch checks
+|   |-- test_shell.py        # SNT-006 shell navigation checks
+|   |-- test_storage.py      # SNT-007 persistence, transaction, and version checks
+|   `-- test_worked_shift.py # SNT-005 arithmetic fixture checks
 |-- .env.example             # Sanitised local environment variable template
 |-- .gitignore
 |-- .python-version          # Supported Python version (3.13)
